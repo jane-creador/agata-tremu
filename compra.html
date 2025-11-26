@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compra — Agatta Trembú</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-inner wrapper">
+        <div class="header-left">
+          <a class="icon-btn" href="catalogo.html" aria-label="Catálogo">
+            <svg width="18" height="12" viewBox="0 0 18 12" fill="none">
+              <path d="M1 1h16M1 6h16M1 11h10" stroke="#000" stroke-width="1.2" />
+            </svg>
+          </a>
+          <a class="icon-btn" href="index.html" aria-label="Inicio">
+            <svg width="18" height="14" viewBox="0 0 18 14" fill="none">
+              <path
+                d="M1 7s3.2-5 8-5 8 5 8 5-3.2 5-8 5-8-5-8-5Z"
+                stroke="#000"
+                stroke-width="1.2"
+              />
+              <circle cx="9" cy="7" r="2.6" stroke="#000" stroke-width="1.1" />
+            </svg>
+          </a>
+          <a class="logo-text" href="about.html">AGATTA</a>
+        </div>
+        <div class="header-right">
+          <div class="search-compact">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+              <circle cx="6" cy="6" r="5.2" stroke="#000" stroke-width="1.2" />
+              <path d="m9.5 9.5 3 3" stroke="#000" stroke-width="1.2" />
+            </svg>
+            <input type="search" placeholder="Buscar" />
+          </div>
+          <div class="chat-widget">
+            <button class="icon-btn chat-toggle" aria-label="Chat">
+              <svg width="16" height="14" viewBox="0 0 16 14" fill="none">
+                <path
+                  d="M2 1h12a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H5l-3 3V2a1 1 0 0 1 1-1Z"
+                  stroke="#000"
+                  stroke-width="1.1"
+                />
+              </svg>
+            </button>
+            <div class="chat-pop">
+              <div class="label">Asistencia</div>
+              <p>Estamos en línea para guiarte.</p>
+              <button class="btn is-ghost" type="button">Iniciar chat</button>
+            </div>
+          </div>
+          <a class="icon-btn" href="login.html" aria-label="Login">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <circle cx="8" cy="5" r="3.2" stroke="#000" stroke-width="1.1" />
+              <path
+                d="M2.5 14c1-2.4 3.1-3.6 5.5-3.6S12.4 11.6 13.5 14"
+                stroke="#000"
+                stroke-width="1.1"
+                stroke-linecap="round"
+              />
+            </svg>
+          </a>
+          <a class="icon-btn" href="compra.html" aria-label="Bolsa">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path
+                d="M3 6.5h10l-.7 7H3.7L3 6.5Z"
+                stroke="#000"
+                stroke-width="1.1"
+              />
+              <path
+                d="M5.5 6.2V4.5A2.5 2.5 0 0 1 8 2a2.5 2.5 0 0 1 2.5 2.5v1.7"
+                stroke="#000"
+                stroke-width="1.1"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrapper cart">
+      <p class="label" style="margin-top: 16px">Compra</p>
+      <h1>Detalle del pedido · Dirección · Pago</h1>
+
+      <section class="panel" style="margin-top: 28px">
+        <h3>Artículos</h3>
+        <div class="cart-item" data-price="180">
+          <div class="thumb"></div>
+          <div class="meta">
+            <div class="label">Collar Bruma</div>
+            <div class="muted">$180.00</div>
+          </div>
+          <div class="qty-control">
+            <button class="qty-btn" data-action="minus">-</button>
+            <div class="qty">1</div>
+            <button class="qty-btn" data-action="plus">+</button>
+            <div style="margin-left: 16px" data-subtotal>$180.00</div>
+          </div>
+        </div>
+        <div class="cart-item" data-price="95">
+          <div class="thumb"></div>
+          <div class="meta">
+            <div class="label">Anillo Raíz</div>
+            <div class="muted">$95.00</div>
+          </div>
+          <div class="qty-control">
+            <button class="qty-btn" data-action="minus">-</button>
+            <div class="qty">1</div>
+            <button class="qty-btn" data-action="plus">+</button>
+            <div style="margin-left: 16px" data-subtotal>$95.00</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" style="margin-top: 26px">
+        <h3>Dirección de envío</h3>
+        <input class="input-line" type="text" placeholder="Nombre completo" />
+        <input class="input-line" type="text" placeholder="Calle y número" />
+        <input class="input-line" type="text" placeholder="Ciudad / Estado" />
+        <input class="input-line" type="text" placeholder="Código postal" />
+      </section>
+
+      <section class="panel" style="margin-top: 26px">
+        <h3>Método de pago</h3>
+        <label style="display: flex; align-items: center; gap: 8px; margin: 8px 0">
+          <input type="radio" name="pago" checked /> Tarjeta
+        </label>
+        <label style="display: flex; align-items: center; gap: 8px; margin: 8px 0">
+          <input type="radio" name="pago" /> PayPal
+        </label>
+        <label style="display: flex; align-items: center; gap: 8px; margin: 8px 0">
+          <input type="radio" name="pago" /> Transferencia
+        </label>
+      </section>
+
+      <section
+        class="panel"
+        style="
+          margin-top: 26px;
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+          gap: 18px;
+          align-items: center;
+        "
+      >
+        <div class="totals">
+          <div class="label">Total</div>
+          <h2 id="grandTotal">$0.00</h2>
+          <p class="muted">El total se actualiza con los botones + y –.</p>
+        </div>
+        <div style="text-align: right">
+          <button class="btn" id="payBtn">Pagar</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="modal">
+      <div class="modal-content">
+        <p class="label">Compra exitosa</p>
+        <h2>Tu pedido está confirmado.</h2>
+        <p class="muted">Recibirás un email con los detalles y tracking.</p>
+        <button class="btn is-ghost" id="closeModal" type="button">Cerrar</button>
+      </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
